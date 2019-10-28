@@ -91,3 +91,10 @@ Folderlist, genera una lista con el nombres de todos los archivos .txt .pdf .doc
 Se pudo lograr el objetivo principal del proyecto que fue diseñar e implementar una aplicación para realizar búsquedas de texto en documentos con el lenguaje de programación java, con el cual se pudo aplicar la búsqueda palabras o frases en documentos por medio de arboles y algoritmos de ordenamiento para tener un orden de resultados.Se pudo investigar acerca del paradigma orientado a objetos en java, para la implementación de clases, atributos y métodos. También se pudieron aplicar patrones de diseño para la solución del problema.
 
 ### VII. Bibliografía:
+https://github.com/antgonto/datastructures
+https://www.baeldung.com/java-copy-file
+https://www.javatpoint.com/how-to-open-a-file-in-java
+https://stackoverflow.com/questions/2615749/java-method-to-get-position-of-a-match-in-a-string
+https://stackoverflow.com/questions/10367722/clearing-my-jframe-jpanel-in-a-new-game
+https://www.guru99.com/string-contains-method-java.html
+https://www.codota.com/code/java/methods/java.awt.Desktop/open
