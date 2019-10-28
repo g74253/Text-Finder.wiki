@@ -86,7 +86,7 @@ Referencia,es un algoritmo que obtiene un poco de texto alrededor de la palabra 
 Folderlist, genera una lista con el nombres de todos los archivos .txt .pdf .docx que se encuentran en una carpeta y sus subcarpetas.
 
 ## Problemas encontrados:
-
+No se encontraron problemas, que pudieran afectar el programa. 
 ### VI.Conclusión:
 Se pudo lograr el objetivo principal del proyecto que fue diseñar e implementar una aplicación para realizar búsquedas de texto en documentos con el lenguaje de programación java, con el cual se pudo aplicar la búsqueda palabras o frases en documentos por medio de arboles y algoritmos de ordenamiento para tener un orden de resultados.Se pudo investigar acerca del paradigma orientado a objetos en java, para la implementación de clases, atributos y métodos. También se pudieron aplicar patrones de diseño para la solución del problema.
 
