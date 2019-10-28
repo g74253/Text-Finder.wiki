@@ -98,3 +98,6 @@ https://stackoverflow.com/questions/2615749/java-method-to-get-position-of-a-mat
 https://stackoverflow.com/questions/10367722/clearing-my-jframe-jpanel-in-a-new-game
 https://www.guru99.com/string-contains-method-java.html
 https://www.codota.com/code/java/methods/java.awt.Desktop/open
+https://docs.oracle.com/javase/tutorial/java/nutsandbolts/operators.html
+https://stackoverflow.com/questions/14676407/list-all-files-in-the-folder-and-also-sub-folders
+https://stackoverflow.com/questions/14958732/how-can-i-add-the-apache-poi-library-in-eclipse-for-selenium-webdriver-project
