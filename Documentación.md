@@ -42,6 +42,8 @@ Lo primero que se hizo fue leer el proyecto detenidamente para poder entenderlo,
 * Hacer que se puedan abrir el documento en la posición donde aparecen las ocurrencias desde la aplicación.
 
 ### IV. Diseño:
+## Diagrama de clases:
+![Diagram](https://user-images.githubusercontent.com/38565604/67650300-19d2b180-f902-11e9-94a6-df992ce18aa7.png)
 
 ### V. Implementación:
 
